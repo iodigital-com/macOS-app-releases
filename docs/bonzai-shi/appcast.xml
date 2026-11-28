@@ -3,6 +3,22 @@
     <channel>
         <title>Bonzai-shi</title>
         <item>
+            <title>0.7.0</title>
+            <pubDate>Sat, 28 Nov 2026 20:36:25 +0100</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Bonzai-shi now includes Cursor Launcher and Claude Launcher with Start, Stop, and optional Launch at Login options.
+- Launcher controls now have one compact row per app.
+- A status panel now names launchers still working before an update.
+- Install and Relaunch wait for work and restart launchers.
+- Install on Quit keeps launchers running and restarts them on the new version when idle.
+- Embedded launchers now open their containing Bonzai-shi app instead of another copy.
+- Install Bonzai-shi CLI installs directly without opening the CLI doctor.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.7.0/Bonzai-shi-0.7.0.zip" length="9419617" type="application/octet-stream" sparkle:edSignature="BuONrXQcMTHxwuMcvJH+NI4Z2fXVmQ9sweBYOZTB2BIvxVf94pndhDfICNj9XOpMXVFt4E/rhKTQi+eT82S/Aw=="/>
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Fri, 27 Nov 2026 12:56:52 +0100</pubDate>
             <sparkle:version>6</sparkle:version>
