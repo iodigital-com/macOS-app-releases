@@ -242,18 +242,18 @@ Unzip and open `Nutag.app`; it offers to move itself to Applications. Nutag then
 
 ## Certio
 
-Internal tool for an iO team. It only works with an iO account that has been granted access. Current version: **0.9.0 (build 14)**. Released 2026-11-27.
+Internal tool for an iO team. It only works with an iO account that has been granted access. Current version: **0.9.1 (build 15)**. Released 2026-11-28.
 
 - macOS 27 or later
 - Apple silicon
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/certio-v0.9.0/Certio-0.9.0.zip"><img src="assets/Certio.png" alt="Certio app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/certio-v0.9.1/Certio-0.9.1.zip"><img src="assets/Certio.png" alt="Certio app icon" width="128" height="128"></a>
 
-[Download Certio 0.9.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/certio-v0.9.0/Certio-0.9.0.zip) · SHA-256 `0a8e8fb0406ac6d283487109152a0bbe126cb094edfcc2b802d0e0f1d5fc8b5c`
+[Download Certio 0.9.1](https://github.com/iodigital-com/macOS-app-releases/releases/download/certio-v0.9.1/Certio-0.9.1.zip) · SHA-256 `b73dfbb46ffeb6821ac94bb4bca39e2c541fc0645abd678fb37d36d545b08775`
 
-Unzip and open `Certio.app`; it offers to move itself to Applications. Certio then checks for updates once a day; you can also choose **Check for Updates…** in the Certio menu. Installing always asks first. Earlier versions offer 0.9.0 as an update.
+Unzip and open `Certio.app`; it offers to move itself to Applications. Certio then checks for updates once a day; you can also choose **Check for Updates…** in the Certio menu. Installing always asks first. Earlier versions offer 0.9.1 as an update.
 
 ## Bonzai-shi
 
