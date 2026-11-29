@@ -3,6 +3,22 @@
     <channel>
         <title>Bonzai-shi</title>
         <item>
+            <title>0.8.0</title>
+            <pubDate>Sun, 29 Nov 2026 12:04:24 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Bonzai-shi, Cursor Launcher and Claude Launcher now connect to the 1Password desktop app directly; the 1Password CLI is only needed for the terminal command.
+- Each app asks for its own 1Password approval and works with every vault you can access in the iO 1Password account.
+- If the outcome of a change in 1Password is uncertain, Bonzai-shi never repeats it automatically. Pending 1Password writes… shows what happened and how to resolve it.
+- Import lists only API Credential items titled “Bonzai: …”.
+- Budget usage now appears in the key's Status section, with the reset time on the same row.
+- A key renamed back into an existing brand no longer disappears from the sidebar.
+- Import explains that selected keys are checked with Bonzai and may need 1Password approval.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.8.0/Bonzai-shi-0.8.0.zip" length="9894457" type="application/octet-stream" sparkle:edSignature="pXZzS9kT1nwPvs0dyCkI4+VD22nsh6Ms8XGYRf4Nh27zynqAnKbNkENMUvBjLdkapAWY/4g3KmcDoOY1eLCADw=="/>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Sat, 28 Nov 2026 20:36:25 +0100</pubDate>
             <sparkle:version>7</sparkle:version>
