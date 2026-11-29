@@ -3,6 +3,17 @@
     <channel>
         <title>Certio</title>
         <item>
+            <title>0.9.2</title>
+            <pubDate>Sun, 29 Nov 2026 12:00:20 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=certio&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Bug fixes and stability improvements.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/certio-v0.9.2/Certio-0.9.2.zip" length="3095636" type="application/octet-stream" sparkle:edSignature="d1KJjjuZucM2VSLwoSrNHS8U029kTb2dDhSNeO5tzGoabxc8kLJ0jqTv93stpKFwyrSrdZo7CSZXezJ57qo0Bg=="/>
+        </item>
+        <item>
             <title>0.9.1</title>
             <pubDate>Sat, 28 Nov 2026 19:29:23 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=certio&amp;expanded=true</sparkle:fullReleaseNotesLink>
