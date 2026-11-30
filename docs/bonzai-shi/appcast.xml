@@ -3,6 +3,17 @@
     <channel>
         <title>Bonzai-shi</title>
         <item>
+            <title>0.9.1</title>
+            <pubDate>Mon, 30 Nov 2026 11:19:10 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- `bonzai-shi --help` no longer says the 1Password CLI is required.
+- The user guide is rewritten for first-time users.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.1/Bonzai-shi-0.9.1.zip" length="12683793" type="application/octet-stream" sparkle:edSignature="JRbKR2B5xbOBlcnGIxKYbcEi6B6ih6fBUr8qul6Lhbm30tH0i7Ft6zJtys2WIAGtrLsHFNOFOnTbtei/0BYnAg=="/>
+        </item>
+        <item>
             <title>0.9.0</title>
             <pubDate>Mon, 30 Nov 2026 09:19:03 +0100</pubDate>
             <sparkle:version>9</sparkle:version>
