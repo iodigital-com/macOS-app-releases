@@ -3,6 +3,21 @@
     <channel>
         <title>Apprentio</title>
         <item>
+            <title>0.10.0</title>
+            <pubDate>Mon, 30 Nov 2026 22:38:57 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=apprentio&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Apprentio now talks to the 1Password app directly for everything it does, including creating GitLab SSH keys, backing them up and installing distribution certificates.
+- Apprentio no longer needs the 1Password CLI. A separate checklist step checks the CLI for your own scripts.
+- Distribution certificates are imported straight into the keychain, without a temporary file.
+- Existing SSH keys are backed up to 1Password as SSH keys where possible.
+- Fixed recurring 1Password CLI access failures when checking credentials.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/apprentio-v0.10.0/Apprentio-0.10.0.zip" length="4085926" type="application/octet-stream" sparkle:edSignature="ZhP0eQSZ+Nh82G7SWO4aaAYYtux+85nGDthTsT7waCxagJke+bkFyuQEgEQbsEwnKb4ScFxkfPcLEIKm/5gVBw=="/>
+        </item>
+        <item>
             <title>0.8.0</title>
             <pubDate>Wed, 25 Nov 2026 21:38:21 +0000</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=apprentio&amp;expanded=true</sparkle:fullReleaseNotesLink>
