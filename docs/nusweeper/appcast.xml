@@ -3,6 +3,20 @@
     <channel>
         <title>Nusweeper</title>
         <item>
+            <title>0.6.1</title>
+            <pubDate>Mon, 30 Nov 2026 21:15:57 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=nusweeper&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Project keys are read through 1Password directly; the 1Password command-line tool is no longer needed. Approve Nusweeper once in 1Password and turn on Settings › Developer › Integrate with other apps.
+- When a project key cannot be read, Nusweeper says why: 1Password is locked, access was denied, the app is not running or it did not answer in time.
+- The project list in Settings loads faster.
+- Improved Swedish, Danish, Dutch and French texts for project keys and 1Password.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/nusweeper-v0.6.1/Nusweeper-0.6.1.zip" length="4470398" type="application/octet-stream" sparkle:edSignature="lQEt4yB/fmf6RKH1YquaoAHks0QMNHvzE0N4ipF+anNKkLMTQS+SVwiiUgM7PYFJcs6Dzai2AuWQWcCoSTv9Cw=="/>
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Wed, 25 Nov 2026 22:28:07 +0100</pubDate>
             <sparkle:version>12</sparkle:version>
