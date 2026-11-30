@@ -195,18 +195,18 @@ Unzip and open `Apprentio.app`; it offers to move itself to Applications. Appren
 
 ## Nusweeper
 
-Shows what takes up space on your Mac's disks, in Finder-style columns sorted largest first, with a storage diagnosis that explains what can be cleaned up and how. Available in English, Swedish, Danish, Dutch and French. Includes the read-only command-line tool `nusweeper` for Terminal and scripts. Current version: **0.6.0 (build 12)**. Released 2026-11-25.
+Shows what takes up space on your Mac's disks, in Finder-style columns sorted largest first, with a storage diagnosis that explains what can be cleaned up and how. Available in English, Swedish, Danish, Dutch and French. Includes the read-only command-line tool `nusweeper` for Terminal and scripts. Current version: **0.6.1 (build 13)**. Released 2026-11-30.
 
 - macOS 27 or later
 - Apple silicon
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/nusweeper-v0.6.0/Nusweeper-0.6.0.zip"><img src="assets/Nusweeper.png" alt="Nusweeper app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/nusweeper-v0.6.1/Nusweeper-0.6.1.zip"><img src="assets/Nusweeper.png" alt="Nusweeper app icon" width="128" height="128"></a>
 
-[Download Nusweeper 0.6.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/nusweeper-v0.6.0/Nusweeper-0.6.0.zip) · SHA-256 `70a7a9a6d75423ed1efcfbba240c6845d6d003c6cc8bec94d4e918c1cb201350` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/nusweeper-v0.6.0)
+[Download Nusweeper 0.6.1](https://github.com/iodigital-com/macOS-app-releases/releases/download/nusweeper-v0.6.1/Nusweeper-0.6.1.zip) · SHA-256 `c8fc7310fd0b2a2c2f7f45037e714fcc31dd3c4d7dcd85b21ab24f5c0a9e42ed` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/nusweeper-v0.6.1)
 
-Unzip and open `Nusweeper.app`; it offers to move itself to Applications. Nusweeper then checks for updates once a day; you can also choose **Check for Updates…** in the Nusweeper menu. Installing always asks first, and the update dialog lists what is new; **Help › Release Notes** shows the notes for the installed version. Earlier stable versions offer 0.6.0 as an update. For complete results, give Nusweeper Full Disk Access in System Settings › Privacy & Security.
+Unzip and open `Nusweeper.app`; it offers to move itself to Applications. Nusweeper then checks for updates once a day; you can also choose **Check for Updates…** in the Nusweeper menu. Installing always asks first, and the update dialog lists what is new; **Help › Release Notes** shows the notes for the installed version. Earlier stable versions offer 0.6.1 as an update. For complete results, give Nusweeper Full Disk Access in System Settings › Privacy & Security.
 
 ## Roomer
 
