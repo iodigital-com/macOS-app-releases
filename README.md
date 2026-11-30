@@ -131,7 +131,7 @@ Unzip and open `Numage.app`; if it is not in Applications, it offers to move its
 
 ## Numage Pro
 
-Converts images into AIIF text prompts and renders AIIF files back into images with iO Bonzai through iO BonzaiKit. All Bonzai processing stays in the EU. Includes batch export and roundtrip. Current version: **1.3.1 (build 7)**. Released 2026-11-25.
+Converts images into AIIF text prompts and renders AIIF files back into images with iO Bonzai through iO BonzaiKit. All Bonzai processing stays in the EU. Includes batch export and roundtrip. Current version: **1.4.0 (build 8)**. Released 2026-11-30.
 
 - macOS 27 or later
 - Apple silicon
@@ -140,13 +140,13 @@ Converts images into AIIF text prompts and renders AIIF files back into images w
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/numage-pro-v1.3.1/Numage-Pro-1.3.1.zip"><img src="assets/Numage-Pro.png" alt="Numage Pro app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/numage-pro-v1.4.0/Numage-Pro-1.4.0.zip"><img src="assets/Numage-Pro.png" alt="Numage Pro app icon" width="128" height="128"></a>
 
-[Download Numage Pro 1.3.1](https://github.com/iodigital-com/macOS-app-releases/releases/download/numage-pro-v1.3.1/Numage-Pro-1.3.1.zip) · SHA-256 `1121d4d9d79f3694784f781b3e9cb43d83f91254f50151bd132ddb0bf05fcf78` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/numage-pro-v1.3.1)
+[Download Numage Pro 1.4.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/numage-pro-v1.4.0/Numage-Pro-1.4.0.zip) · SHA-256 `945115b957f67463799c415db430b53430271258d3cabc02984b44efe2477a69` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/numage-pro-v1.4.0)
 
-The manual download includes a README and example AIIF files. Automatic updates use the separate app-only archive, [Numage-Pro-update-1.3.1.zip](https://github.com/iodigital-com/macOS-app-releases/releases/download/numage-pro-v1.3.1/Numage-Pro-update-1.3.1.zip), SHA-256 `3e9c6c82b222de60d2491c1ef6e6cc914ab1acb0a5f26e7b4c5e809cb4df4440`.
+The manual download includes a README and example AIIF files. Automatic updates use the separate app-only archive, [Numage-Pro-update-1.4.0.zip](https://github.com/iodigital-com/macOS-app-releases/releases/download/numage-pro-v1.4.0/Numage-Pro-update-1.4.0.zip), SHA-256 `b8d2d12d9f989d29359b9aef26aad35bc60b7eb288da1e6d9a30b1c1d7d41e5f`.
 
-Unzip and open `Numage Pro.app`; if it is not in Applications, it offers to move itself there. In Settings, choose your own Keychain API key or a shared Bonzai project key read from 1Password. Bonzai-shi is optional; each job retains its selected credential source. Numage Pro then checks for updates once a day; you can also choose **Check for Updates…** in the Numage Pro menu. Installing always asks first and shows what the update contains. Numage Pro 1.0.0 cannot update itself: install the current version once by hand.
+Unzip and open `Numage Pro.app`; if it is not in Applications, it offers to move itself there. In Settings, choose your own Keychain API key or a shared Bonzai project key read from the 1Password app (turn on Settings › Developer › Integrate with other apps in 1Password; the 1Password CLI is not needed). Bonzai-shi is optional; each job retains its selected credential source. Numage Pro then checks for updates once a day; you can also choose **Check for Updates…** in the Numage Pro menu. Installing always asks first and shows what the update contains. Numage Pro 1.0.0 cannot update itself: install the current version once by hand.
 
 ## OneDrivinator
 
