@@ -227,18 +227,18 @@ Unzip and open `Roomer.app`; it offers to move itself to Applications. Roomer th
 
 ## Nutag
 
-Keywords, titles, descriptions, copyright and place for image files on your own disk. AI analysis through Bonzai or Apple's on-device model proposes keywords, descriptions, translations and a geotag, which you approve before anything is saved. Bonzai costs can go to a project chosen from Bonzai-shi. Metadata is written to XMP, IPTC and EXIF for compatibility with Finder, Lightroom, Bridge and Photo Mechanic; camera RAW files get an `.xmp` sidecar. Current version: **0.3.0 (build 6)**. Released 2026-11-25.
+Keywords, titles, descriptions, copyright and place for image files on your own disk. AI analysis through Bonzai or Apple's on-device model proposes keywords, descriptions, translations and a geotag, which you approve before anything is saved. Bonzai costs can go to a project chosen from Bonzai-shi; its key is read through 1Password's desktop integration, with approval in 1Password. Metadata is written to XMP, IPTC and EXIF for compatibility with Finder, Lightroom, Bridge and Photo Mechanic; camera RAW files get an `.xmp` sidecar. Current version: **0.4.0 (build 7)**. Released 2026-11-30.
 
 - macOS 27 or later
 - Apple silicon
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/nutag-v0.3.0/Nutag-0.3.0.zip"><img src="assets/Nutag.png" alt="Nutag app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/nutag-v0.4.0/Nutag-0.4.0.zip"><img src="assets/Nutag.png" alt="Nutag app icon" width="128" height="128"></a>
 
-[Download Nutag 0.3.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/nutag-v0.3.0/Nutag-0.3.0.zip) · SHA-256 `b115ebd68d94ec12fb742c5c272c58476b4dc0c6145e07009feedc06f546e81c` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/nutag-v0.3.0)
+[Download Nutag 0.4.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/nutag-v0.4.0/Nutag-0.4.0.zip) · SHA-256 `08a6e63fad1263fe551840e2c39ae707af81ef688aa3abe286e3c1d813616ddb` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/nutag-v0.4.0)
 
-Unzip and open `Nutag.app`; it offers to move itself to Applications. Nutag then checks for updates once a day; you can also choose **Check for Updates…** in the Nutag menu. Installing always asks first. 0.1.1 and later offer 0.3.0 as an update; 0.1.0 has no updates, so install the current version by hand once.
+Unzip and open `Nutag.app`; it offers to move itself to Applications. Nutag then checks for updates once a day; you can also choose **Check for Updates…** in the Nutag menu. Installing always asks first. 0.1.1 and later offer 0.4.0 as an update; 0.1.0 has no updates, so install the current version by hand once.
 
 ## Certio
 
