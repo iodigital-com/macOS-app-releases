@@ -3,6 +3,18 @@
     <channel>
         <title>Bonzai-shi</title>
         <item>
+            <title>0.9.0</title>
+            <pubDate>Mon, 30 Nov 2026 09:19:03 +0100</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- The `bonzai-shi` terminal command now uses a small helper inside Bonzai-shi.app to read keys, with no lingering processes.
+- The command now starts 1Password automatically when not running and reads keys immediately, without retrying denied approvals.
+- A progress indicator appears while waiting for 1Password, and `bonzai-shi doctor` shows which method is used.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.0/Bonzai-shi-0.9.0.zip" length="12683858" type="application/octet-stream" sparkle:edSignature="aY/Yu1XNZJF38aKEDoNX/KHk3DjdNCNzdsofOmAZE7ZStgMexo+ckU6ETRl2qEV2YdUtWir6fHG9NtRidC9+DA=="/>
+        </item>
+        <item>
             <title>0.8.0</title>
             <pubDate>Sun, 29 Nov 2026 12:04:24 +0100</pubDate>
             <sparkle:version>8</sparkle:version>
