@@ -3,6 +3,20 @@
     <channel>
         <title>Bonzai-shi</title>
         <item>
+            <title>0.9.2</title>
+            <pubDate>Mon, 30 Nov 2026 23:42:26 +0100</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- New `bonzai-shi run grok` starts Grok Build TUI with your Bonzai key and the four Bonzai models.
+- 1Password import now finds keys even when the account can see vaults it can't read.
+- A new Mac starts with an empty key list, with no setup step.
+- Importing and bringing over older keys moved to the new Doctor window.
+- Keys whose brand matches another project's name now appear in the sidebar.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.2/Bonzai-shi-0.9.2.zip" length="12705110" type="application/octet-stream" sparkle:edSignature="7gmhZnKkNWh36RDwIkpRHNYtNXgIXoLiswmBd9njuDW1KMDP1Si35EkkY/20HAm1L15I2a3aD9iBnLKNZMBMBw=="/>
+        </item>
+        <item>
             <title>0.9.1</title>
             <pubDate>Mon, 30 Nov 2026 11:19:10 +0100</pubDate>
             <sparkle:version>10</sparkle:version>
