@@ -3,6 +3,17 @@
     <channel>
         <title>Roomer</title>
         <item>
+            <title>0.6.1</title>
+            <pubDate>Mon, 30 Nov 2026 21:00:07 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=roomer&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- The menu bar icons no longer jump when closing the main window, though the Dock icon still disappears.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/roomer-v0.6.1/Roomer-0.6.1.zip" length="2792337" type="application/octet-stream" sparkle:edSignature="8vTlxjNfaABhSFdpaegThxQrz6wdCT5xGotR8k+UgVjV3pFX1pBrQeReW3jGBJJU35AzS2gWlMW6Bm5TaYixCg=="/>
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Fri, 20 Nov 2026 15:45:11 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=roomer&amp;expanded=true</sparkle:fullReleaseNotesLink>
