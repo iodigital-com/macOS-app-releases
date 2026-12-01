@@ -257,7 +257,7 @@ Unzip and open `Certio.app`; it offers to move itself to Applications. Certio th
 
 ## Bonzai-shi
 
-Keeps your Bonzai API keys in 1Password and starts AI tools with the right key — sorted by brand and project, so you can see at a glance which key a session bills to. Current version: **0.9.2 (build 11)**. Released 2026-11-30.
+Keeps your Bonzai API keys in 1Password and starts AI tools with the right key — sorted by brand and project, so you can see at a glance which key a session bills to. Current version: **0.9.3 (build 12)**. Released 2026-12-01.
 
 - **Cursor and Claude Desktop:** the bundled Cursor Launcher and Claude Launcher menu bar apps open each key in its own profile.
 - **Terminal:** `bonzai-shi run claude`, `run grok` and `run cursor` start Claude Code, Grok Build TUI or Cursor with the key linked to the current folder. Claude Code and Grok only get a temporary session token; the real key stays with Bonzai-shi.
@@ -271,9 +271,9 @@ Requirements:
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.2/Bonzai-shi-0.9.2.zip"><img src="assets/Bonzai-shi.png" alt="Bonzai-shi app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.3/Bonzai-shi-0.9.3.zip"><img src="assets/Bonzai-shi.png" alt="Bonzai-shi app icon" width="128" height="128"></a>
 
-[Download Bonzai-shi 0.9.2](https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.2/Bonzai-shi-0.9.2.zip) · SHA-256 `61b9b1b38c5ba2c2346f6bc91bcaa41c4c1948c8a99ca688c82c18dbfbe78c88` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/bonzai-shi-v0.9.2)
+[Download Bonzai-shi 0.9.3](https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.3/Bonzai-shi-0.9.3.zip) · SHA-256 `2a81668fd602e1711892a51213222daf9abc4053810f2ec40dab8c0baf4f2115` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/bonzai-shi-v0.9.3)
 
 Unzip and drag `Bonzai-shi.app` to Applications. Bonzai-shi checks for updates automatically; you can also choose **Check for Updates…** in the app menu. Installing always asks first, and the launchers and terminal command are updated with the app. Install the `bonzai-shi` command from the app menu; Claude Code (with `--bare` support) or Grok Build TUI are only needed for the matching `run` command. Bonzai-shi 0.2.0 and earlier cannot update themselves: install the current version once by hand.
 
