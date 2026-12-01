@@ -3,6 +3,19 @@
     <channel>
         <title>Bonzai-shi</title>
         <item>
+            <title>0.10.0</title>
+            <pubDate>Tue, 01 Dec 2026 13:18:03 +0100</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- New `bonzai-shi run codex` and `bonzai-shi run opencode` start Codex CLI and OpenCode with your Bonzai key and the four Bonzai models. No OpenAI or OpenCode account is needed.
+- New **VS Code Launcher** opens VS Code with a key's own profile and the Continue extension, chatting with the Bonzai models without a Microsoft or Continue account.
+- Cursor Launcher is now **Grok Launcher**, following Cursor's new name. Profiles and settings are kept.
+- New app icons for all three launchers. Claude and VS Code Launcher show only their icon in the menu bar.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.10.0/Bonzai-shi-0.10.0.zip" length="13712824" type="application/octet-stream" sparkle:edSignature="z0z7zLi7QGvylkHSc/6IVivypBj1CDCpVM/N1HaSwpKh7oMmhGnuAf51z2lGBwNPBYZd3sA1f5Xi2RAaJR78Dw=="/>
+        </item>
+        <item>
             <title>0.9.3</title>
             <pubDate>Tue, 01 Dec 2026 10:31:23 +0100</pubDate>
             <sparkle:version>12</sparkle:version>
