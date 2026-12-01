@@ -257,27 +257,27 @@ Unzip and open `Certio.app`; it offers to move itself to Applications. Certio th
 
 ## Bonzai-shi
 
-**SQLite setup is explicit:** upgrade every registry consumer, stop them and retire older installed application binaries before using Bonzai-shi to initialize, import JSON or recover a recorded interrupted setup. Reads never automatically migrate or fall back to JSON. Publishing or installing these releases does not authorize live migration.
+Keeps your Bonzai API keys in 1Password and starts AI tools with the right key — sorted by brand and project, so you can see at a glance which key a session bills to. Current version: **0.9.2 (build 11)**. Released 2026-11-30.
 
-Manages Bonzai project keys in 1Password, sorted by brand and project, with bundled Cursor and Claude menu bar launchers. Current version: **0.8.0 (build 8)**. Released 2026-11-29.
+- **Cursor and Claude Desktop:** the bundled Cursor Launcher and Claude Launcher menu bar apps open each key in its own profile.
+- **Terminal:** `bonzai-shi run claude`, `run grok` and `run cursor` start Claude Code, Grok Build TUI or Cursor with the key linked to the current folder. Claude Code and Grok only get a temporary session token; the real key stays with Bonzai-shi.
+- **Keys:** add, import, check budget and validity, and link keys to project folders. Bonzai-shi does not issue new keys.
+
+Requirements:
 
 - macOS 27 or later
 - Apple silicon
-- 1Password desktop app signed in to the iO account, and an iO Bonzai API key; the 1Password CLI only for the terminal command
+- 1Password desktop app signed in to the iO account, and an iO Bonzai API key. The 1Password CLI is not needed.
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.8.0/Bonzai-shi-0.8.0.zip"><img src="assets/Bonzai-shi.png" alt="Bonzai-shi app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.2/Bonzai-shi-0.9.2.zip"><img src="assets/Bonzai-shi.png" alt="Bonzai-shi app icon" width="128" height="128"></a>
 
-[Download Bonzai-shi 0.8.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.8.0/Bonzai-shi-0.8.0.zip) · SHA-256 `357bdde151b6754c1ca4dc1d77759742f18cec64d565a7bda44de224d77fcbb4` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/bonzai-shi-v0.8.0)
+[Download Bonzai-shi 0.9.2](https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.2/Bonzai-shi-0.9.2.zip) · SHA-256 `61b9b1b38c5ba2c2346f6bc91bcaa41c4c1948c8a99ca688c82c18dbfbe78c88` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/bonzai-shi-v0.9.2)
 
-Quit the previous Bonzai-shi, unzip and drag `Bonzai-shi.app` itself to Applications with Finder. **Manual bootstrap:** 0.2.0 and earlier have no configured updates; install the current version by hand once. 0.3.0 was the first updater-enabled manager. Future versions are checked automatically; **Check for Updates…** is in the app menu and **Help → Release Notes** opens the installed version's notes. Installing always asks first, and update relaunch waits for active key operations.
+Unzip and drag `Bonzai-shi.app` to Applications. Bonzai-shi checks for updates automatically; you can also choose **Check for Updates…** in the app menu. Installing always asks first, and the launchers and terminal command are updated with the app. Install the `bonzai-shi` command from the app menu; Claude Code (with `--bare` support) or Grok Build TUI are only needed for the matching `run` command. Bonzai-shi 0.2.0 and earlier cannot update themselves: install the current version once by hand.
 
-[Stable update feed](https://iodigital-com.github.io/macOS-app-releases/bonzai-shi/appcast.xml). Bonzai-shi is a separate product with bundle ID `com.iodigital.it.bonzaishi`. Its dedicated feed does not replace, redirect or update Bonzai Key or any other key-manager app. App-specific preferences and window state are not migrated.
-
-The app bundles its matching CLI and offers installation or upgrades from its menu, retaining previous binaries. There is no separate CLI binary download. Claude sessions require Claude Code with `--bare` support and the 1Password CLI; Node.js is not required. `run cursor` opens folders in Cursor Launcher's per-key profiles.
-
-Cursor Launcher and Claude Launcher are included in Bonzai-shi and are no longer offered as separate downloads. Use **Menu bar launchers…** to start or stop them and set Launch at Login. If you still have the older standalone launchers, quit them, turn off their Open at Login setting and delete them; existing profiles are kept.
+If you still have the older standalone Cursor Launcher or Claude Launcher, quit them, turn off their Open at Login setting and delete them. Existing profiles are kept and used by the bundled launchers.
 
 ## All apps
 
