@@ -277,48 +277,10 @@ Quit the previous Bonzai-shi, unzip and drag `Bonzai-shi.app` itself to Applicat
 
 The app bundles its matching CLI and offers installation or upgrades from its menu, retaining previous binaries. There is no separate CLI binary download. Claude sessions require Claude Code with `--bare` support and the 1Password CLI; Node.js is not required. `run cursor` opens folders in Cursor Launcher's per-key profiles.
 
-Cursor Launcher and Claude Launcher are now included in Bonzai-shi. Use **Menu bar launchers…** to start or stop them and set Launch at Login. Before switching, quit older standalone launchers and disable their Open at Login setting; existing profiles are kept.
-
-## Cursor Launcher (legacy standalone download)
-
-Opens separate Cursor profiles for Bonzai project keys. Current version: **0.3.0 (build 8)**. Released 2026-11-25.
-
-- macOS 27 or later
-- Apple silicon
-- 1Password CLI and registered Bonzai keys; Cursor
-- Signed with Developer ID and notarised by Apple
-- Update archives include Sparkle EdDSA signatures
-
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/cursor-v0.3.0/Cursor-Launcher-0.3.0.zip"><img src="assets/Cursor-Launcher.png" alt="Cursor Launcher app icon" width="128" height="128"></a>
-
-[Download Cursor Launcher 0.3.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/cursor-v0.3.0/Cursor-Launcher-0.3.0.zip) · SHA-256 `87444e89395aa4e7664ffbc740d5dfc54303f0c37420fe8259c4f6adf36828ad` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/cursor-v0.3.0)
-
-Quit the previous launcher, unzip and drag `Cursor Launcher.app` itself to Applications with Finder. **Manual bootstrap:** 0.1.2 and earlier have no configured updates; install the current version by hand once. 0.2.0 was the first updater-enabled launcher. Future versions are checked automatically; **Check for Updates…** and **Release Notes** are in the menu bar menu. Installing always asks first, and update relaunch waits for active profile launches. Existing profiles are kept.
-
-[Stable update feed](https://iodigital-com.github.io/macOS-app-releases/cursor/appcast.xml). Requires the explicit SQLite setup and retirement of older consumers described above; no automatic JSON migration or fallback.
-
-From Bonzai Launcher: delete the old app and turn on **Open at Login** again in Cursor Launcher; profiles are kept.
-
-## Claude Launcher (legacy standalone download)
-
-Opens separate Claude Desktop profiles for Bonzai project keys. Current version: **0.3.0 (build 6)**. Released 2026-11-25.
-
-- macOS 27 or later
-- Apple silicon
-- 1Password CLI and registered Bonzai keys; Claude Desktop
-- Signed with Developer ID and notarised by Apple
-- Update archives include Sparkle EdDSA signatures
-
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/claude-v0.3.0/Claude-Launcher-0.3.0.zip"><img src="assets/Claude-Launcher.png" alt="Claude Launcher app icon" width="128" height="128"></a>
-
-[Download Claude Launcher 0.3.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/claude-v0.3.0/Claude-Launcher-0.3.0.zip) · SHA-256 `5b73345ebbe52c8746a7f46d2a8d708833c46df9192598421ea6b470a5eccf64` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/claude-v0.3.0)
-
-Quit the previous launcher, unzip and drag `Claude Launcher.app` itself to Applications with Finder. **Manual bootstrap:** 0.1.1 and earlier have no configured updates; install the current version by hand once. 0.2.0 was the first updater-enabled launcher. Future versions are checked automatically; **Check for Updates…** and **Release Notes** are in the menu bar menu. Installing always asks first, and update relaunch waits for active profile launches. Existing profiles are kept.
-
-[Stable update feed](https://iodigital-com.github.io/macOS-app-releases/claude/appcast.xml). Requires the explicit SQLite setup and retirement of older consumers described above; no automatic JSON migration or fallback.
+Cursor Launcher and Claude Launcher are included in Bonzai-shi and are no longer offered as separate downloads. Use **Menu bar launchers…** to start or stop them and set Launch at Login. If you still have the older standalone launchers, quit them, turn off their Open at Login setting and delete them; existing profiles are kept.
 
 ## All apps
 
-For installed apps with updates configured, use the app's update command — no GitHub account is required to download. Bonzai-shi 0.3.0, Cursor Launcher 0.2.0 and Claude Launcher 0.2.0 are the first updater-enabled versions and must be installed manually once; subsequent updates use their separate signed feeds. Releases tagged `-test-` are update tests, not stable versions.
+For installed apps with updates configured, use the app's update command — no GitHub account is required to download. Bonzai-shi 0.3.0 is the first updater-enabled version and must be installed manually once; subsequent updates use their separate signed feeds. Releases tagged `-test-` are update tests, not stable versions.
 
 [Full releases](https://github.com/iodigital-com/macOS-app-releases/releases)
