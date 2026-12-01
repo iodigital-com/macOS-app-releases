@@ -257,10 +257,10 @@ Unzip and open `Certio.app`; it offers to move itself to Applications. Certio th
 
 ## Bonzai-shi
 
-Keeps your Bonzai API keys in 1Password and starts AI tools with the right key — sorted by brand and project, so you can see at a glance which key a session bills to. Current version: **0.9.3 (build 12)**. Released 2026-12-01.
+Keeps your Bonzai API keys in 1Password and starts AI tools with the right key — sorted by brand and project, so you can see at a glance which key a session bills to. Current version: **0.10.0 (build 13)**. Released 2026-12-01.
 
-- **Cursor and Claude Desktop:** the bundled Cursor Launcher and Claude Launcher menu bar apps open each key in its own profile.
-- **Terminal:** `bonzai-shi run claude`, `run grok` and `run cursor` start Claude Code, Grok Build TUI or Cursor with the key linked to the current folder. Claude Code and Grok only get a temporary session token; the real key stays with Bonzai-shi.
+- **Cursor, Claude Desktop and VS Code:** the bundled Grok Launcher, Claude Launcher and VS Code Launcher menu bar apps open each key in its own profile. VS Code chats with the Bonzai models through the Continue extension, with no Microsoft or Continue account.
+- **Terminal:** `bonzai-shi run claude`, `run grok`, `run codex`, `run opencode` and `run cursor` start Claude Code, Grok Build TUI, Codex CLI, OpenCode or Cursor with the key linked to the current folder. The terminal tools only get a temporary session token; the real key stays with Bonzai-shi, and no OpenAI or OpenCode account is needed.
 - **Keys:** add, import, check budget and validity, and link keys to project folders. Bonzai-shi does not issue new keys.
 
 Requirements:
@@ -271,13 +271,13 @@ Requirements:
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.3/Bonzai-shi-0.9.3.zip"><img src="assets/Bonzai-shi.png" alt="Bonzai-shi app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.10.0/Bonzai-shi-0.10.0.zip"><img src="assets/Bonzai-shi.png" alt="Bonzai-shi app icon" width="128" height="128"></a>
 
-[Download Bonzai-shi 0.9.3](https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.9.3/Bonzai-shi-0.9.3.zip) · SHA-256 `2a81668fd602e1711892a51213222daf9abc4053810f2ec40dab8c0baf4f2115` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/bonzai-shi-v0.9.3)
+[Download Bonzai-shi 0.10.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.10.0/Bonzai-shi-0.10.0.zip) · SHA-256 `5b0d0ab5b533245de01dac9fb825d829c44866d98ff0bae47e2c9eaaa9b5d01b` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/bonzai-shi-v0.10.0)
 
-Unzip and drag `Bonzai-shi.app` to Applications. Bonzai-shi checks for updates automatically; you can also choose **Check for Updates…** in the app menu. Installing always asks first, and the launchers and terminal command are updated with the app. Install the `bonzai-shi` command from the app menu; Claude Code (with `--bare` support) or Grok Build TUI are only needed for the matching `run` command. Bonzai-shi 0.2.0 and earlier cannot update themselves: install the current version once by hand.
+Unzip and drag `Bonzai-shi.app` to Applications. Bonzai-shi checks for updates automatically; you can also choose **Check for Updates…** in the app menu. Installing always asks first, and the launchers and terminal command are updated with the app. Install the `bonzai-shi` command from the app menu; Claude Code (with `--bare` support), Grok Build TUI, Codex CLI or OpenCode are only needed for the matching `run` command. Bonzai-shi 0.2.0 and earlier cannot update themselves: install the current version once by hand.
 
-If you still have the older standalone Cursor Launcher or Claude Launcher, quit them, turn off their Open at Login setting and delete them. Existing profiles are kept and used by the bundled launchers.
+Cursor Launcher is now called Grok Launcher. If you still have the older standalone Cursor Launcher or Claude Launcher, quit them, turn off their Open at Login setting and delete them. Existing profiles are kept and used by the bundled launchers.
 
 ## All apps
 
