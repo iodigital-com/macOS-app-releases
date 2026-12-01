@@ -3,6 +3,17 @@
     <channel>
         <title>Bonzai-shi</title>
         <item>
+            <title>0.10.1</title>
+            <pubDate>Tue, 01 Dec 2026 16:38:57 +0100</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- The launcher panel now shows the Grok Build, Claude and VS Code icons for their launchers.
+- The terminal command reads keys faster when 1Password is not running yet.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.10.1/Bonzai-shi-0.10.1.zip" length="13917420" type="application/octet-stream" sparkle:edSignature="ANPF/rRh5bdhf3wJM6W46KwNbbyXgPY4GwOdeT1k+ohiVMM28ocvjDx+NK+tHfOcc3jkPUy1ecnXtWdPzMUODg=="/>
+        </item>
+        <item>
             <title>0.10.0</title>
             <pubDate>Tue, 01 Dec 2026 13:18:03 +0100</pubDate>
             <sparkle:version>13</sparkle:version>
