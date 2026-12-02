@@ -3,6 +3,21 @@
     <channel>
         <title>Bonzai-shi</title>
         <item>
+            <title>0.10.2</title>
+            <pubDate>Wed, 02 Dec 2026 10:32:31 +0100</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- **Check Key works again.** Working keys were shown as "Bonzai did not accept this key", and `bonzai-shi run` then refused them. A firewall in front of Bonzai now blocks the budget lookup for every key; that is no longer taken as a rejected key. Press Check Key once to clear a wrong mark.
+- When a key works but Bonzai doesn't report its budget, the key's page says so instead of showing an error.
+- **Check 1Password** checks that every saved item still exists, without reading any key.
+- **Relink to Another Item…** points a key at the 1Password item that now holds it, keeping its name, issuer and repository links.
+- Import can include API Credential items with other titles, if Bonzai accepts their key.
+- Linking a folder that another key already uses now says which key and offers to move the link.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.10.2/Bonzai-shi-0.10.2.zip" length="13980318" type="application/octet-stream" sparkle:edSignature="rlrNphlz51t0iFp1O5Zx40QKct08ZxiWix/9ZsLJjOi055t0Giz4COEtFkbdQM2Has91YCrrHHzy/VlenNzZBw=="/>
+        </item>
+        <item>
             <title>0.10.1</title>
             <pubDate>Tue, 01 Dec 2026 16:38:57 +0100</pubDate>
             <sparkle:version>14</sparkle:version>
