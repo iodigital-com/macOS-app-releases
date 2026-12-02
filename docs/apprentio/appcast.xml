@@ -3,6 +3,17 @@
     <channel>
         <title>Apprentio</title>
         <item>
+            <title>0.11.2</title>
+            <pubDate>Wed, 02 Dec 2026 14:52:41 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=apprentio&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.11.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Apprentio no longer runs `xcrun` at launch. The Xcode step looks for Git inside the selected Xcode directly, and the notarization profile is verified against Apple only when you choose Check all, Check again or the verify button.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/apprentio-v0.11.2/Apprentio-0.11.2.zip" length="4111970" type="application/octet-stream" sparkle:edSignature="tTmQDaFwjWVbl/eo2IcTL+osl0vLKgkINMS1d+sCQox4+o4FaI+FpCuUGFibACpFY1KHJAqyZlmKXZS7Q2JJAg=="/>
+        </item>
+        <item>
             <title>0.11.1</title>
             <pubDate>Wed, 02 Dec 2026 13:56:46 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=apprentio&amp;expanded=true</sparkle:fullReleaseNotesLink>
