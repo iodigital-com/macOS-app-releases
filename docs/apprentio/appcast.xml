@@ -3,6 +3,27 @@
     <channel>
         <title>Apprentio</title>
         <item>
+            <title>1.0.0</title>
+            <pubDate>Wed, 02 Dec 2026 23:20:46 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=apprentio&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Apprentio 1.0: a clean Mac can be taken from first launch to every check green in one sitting.
+- Before you start now lists 1Password first, signed in with access to the shared GOT Apple Development vault.
+- Distribution certificates work on a new Mac: Apprentio detects a missing Apple intermediate certificate, such as Developer ID G2, and adds it when you import from 1Password.
+- Importing distribution certificates shows each step, so waiting for approval in 1Password or macOS is visible.
+- The Gitea panel always offers to save a PAT, with the link to create one and the permissions it needs, and reports it as saved only after it works.
+- The Gitea token is saved in 1Password as Gitea PAT; an item named Gitea is no longer mistaken for it.
+- The Bonzai API key panel is simply the form for saving your key, and creates the shared key list on first save.
+- Text typed in one credential panel no longer appears in another.
+- Cursor is now called Grok Build in Apprentio.
+- GitLab and Gitea panels link straight to sign-in pages.
+- Apprentio no longer writes .env files to ~/.config/apprentio.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/apprentio-v1.0.0/Apprentio-1.0.0.zip" length="4114113" type="application/octet-stream" sparkle:edSignature="b2ZbghqLSRLuGhT/9gvS4Y5r5Sfzo3ly63YIcDxC/k35j0+9xR6erDA7iwDBEQpGq6+U8CUHGhqErRKQ8xJ8Cw=="/>
+        </item>
+        <item>
             <title>0.11.2</title>
             <pubDate>Wed, 02 Dec 2026 14:52:41 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=apprentio&amp;expanded=true</sparkle:fullReleaseNotesLink>
