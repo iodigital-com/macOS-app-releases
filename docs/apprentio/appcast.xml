@@ -3,6 +3,21 @@
     <channel>
         <title>Apprentio</title>
         <item>
+            <title>0.11.0</title>
+            <pubDate>Wed, 02 Dec 2026 12:20:00 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=apprentio&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Removed the provisioning profiles step: Mac apps signed with Developer ID usually need no profile, so the step could fail for developers who had everything they need.
+- OnePasswordKit can be cloned into your Developer folder from the checklist, like the other shared packages.
+- New Jira and Confluence items get clearer names. Existing items still work.
+- The Gitea token instructions list the permissions the token needs.
+- Bonzai key texts show the full item name used by Bonzai-shi.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/apprentio-v0.11.0/Apprentio-0.11.0.zip" length="4085731" type="application/octet-stream" sparkle:edSignature="cQdH91jzmU8AGy2+81RQ+CSejq7rUAHzDA6JY6sNgBeYS4+cV962ViFKeS22Jv0wOOcdOzU0eBfVAkd8H0KOCg=="/>
+        </item>
+        <item>
             <title>0.10.0</title>
             <pubDate>Mon, 30 Nov 2026 22:38:57 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=apprentio&amp;expanded=true</sparkle:fullReleaseNotesLink>
