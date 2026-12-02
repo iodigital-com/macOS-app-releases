@@ -3,6 +3,19 @@
     <channel>
         <title>Apprentio</title>
         <item>
+            <title>0.11.1</title>
+            <pubDate>Wed, 02 Dec 2026 13:56:46 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=apprentio&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- AppMoverKit, UpgradeKit, BonzaiKit and OnePasswordKit are now in one panel, Useful Swift kits, which is done when all four are cloned.
+- The skill for Mac development is listed directly after Skilldex.
+- You can tick off each item in Before you start when it is done. Apprentio ticks items itself when a later check shows they are in place. Thanks to Eduardo Murillo for the idea.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/apprentio-v0.11.1/Apprentio-0.11.1.zip" length="4111550" type="application/octet-stream" sparkle:edSignature="65tzsyJ8O6ufjdJ3zQ4FauiVXdHBFqg6cbPxttARDy9fvltp5geqMQUQsY2nQhZVp44vAuHZw8csScj119LgDQ=="/>
+        </item>
+        <item>
             <title>0.11.0</title>
             <pubDate>Wed, 02 Dec 2026 12:20:00 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=apprentio&amp;expanded=true</sparkle:fullReleaseNotesLink>
