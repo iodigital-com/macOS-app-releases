@@ -180,16 +180,16 @@ Unzip and open `IndyLock.app`; it offers to move itself to Applications. Quit In
 
 ## Apprentio
 
-Onboarding checklist for iO developers on the Mac. Apprentio checks and helps set up Xcode, Homebrew, 1Password, Cursor, VS Code, Claude and Xcode with Bonzai, Skilldex, Git accounts for Gitea, GitHub and GitLab, the shared Gitea packages, code signing and the team's distribution certificates. Swedish and English user interface. Current version: **0.11.2 (build 28)**. Released 2026-12-02.
+Onboarding checklist for iO developers on the Mac. Apprentio checks and helps set up Xcode, Homebrew, 1Password, Cursor, VS Code, Claude and Xcode with Bonzai, Skilldex, Git accounts for Gitea, GitHub and GitLab, the shared Gitea packages, code signing and the team's distribution certificates. Swedish and English user interface. Current version: **1.0.0 (build 33)**. Released 2026-12-02.
 
 - macOS 27 or later
 - Apple silicon
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/apprentio-v0.11.2/Apprentio-0.11.2.zip"><img src="assets/Apprentio.png" alt="Apprentio app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/apprentio-v1.0.0/Apprentio-1.0.0.zip"><img src="assets/Apprentio.png" alt="Apprentio app icon" width="128" height="128"></a>
 
-[Download Apprentio 0.11.2](https://github.com/iodigital-com/macOS-app-releases/releases/download/apprentio-v0.11.2/Apprentio-0.11.2.zip) · SHA-256 `00044ce0ee5dbec8192f13dcc3f49a479acf1102b49dcb0b420efbfdae51887e`
+[Download Apprentio 1.0.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/apprentio-v1.0.0/Apprentio-1.0.0.zip) · SHA-256 `1be0803d8637baec9192416cfd5ec0b6f974cefb5299167a172af4c33b87aec2`
 
 Unzip and open `Apprentio.app`; it offers to move itself to Applications. Apprentio then checks for updates once a day; you can also choose **Sök efter uppdateringar…** in the Apprentio menu. Installing always asks first, and never interrupts a running installation. Apprentio 0.2.4 and earlier cannot update themselves: install 0.2.5 once by hand.
 
