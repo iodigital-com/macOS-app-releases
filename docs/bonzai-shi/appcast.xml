@@ -3,6 +3,20 @@
     <channel>
         <title>Bonzai-shi</title>
         <item>
+            <title>0.11.0</title>
+            <pubDate>Fri, 04 Dec 2026 09:49:25 +0100</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Import button at the bottom of the key list now imports Bonzai: items from 1Password.
+- The Doctor now handles more complex imports.
+- Installing the CLI sets the PATH for zsh; other shells have manual instructions in the Doctor.
+- Installing or removing the CLI now displays a confirmation and PATH status.
+- Interrupted saves to 1Password are now in the Doctor instead of the app menu and are shown only when needed.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/bonzai-shi-v0.11.0/Bonzai-shi-0.11.0.zip" length="13987981" type="application/octet-stream" sparkle:edSignature="SOo1pzLLG0etdKzgvcagLkV5vXnXAY9ujxOuFLxpZV9cpA8qBdqWAYwRSVYLloHC2YEAqMJTWrvygYZGEoYKDQ=="/>
+        </item>
+        <item>
             <title>0.10.2</title>
             <pubDate>Wed, 02 Dec 2026 10:32:31 +0100</pubDate>
             <sparkle:version>15</sparkle:version>
