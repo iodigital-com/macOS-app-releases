@@ -47,7 +47,7 @@ Unzip and open `Nutwork.app`; it offers to move itself to Applications. Nutwork 
 
 ## Aivis
 
-AI tagging and descriptions for files in Elvis DAM, on this Mac with Apple Intelligence or with iO Bonzai. Current version: **1.4.1 (build 11)**. Released 2026-11-25.
+AI tagging and descriptions for files in Elvis DAM, on this Mac with Apple Intelligence or with iO Bonzai. Current version: **1.6.0 (build 13)**. Released 2026-12-04.
 
 - macOS 27 or later
 - Apple silicon
@@ -55,17 +55,17 @@ AI tagging and descriptions for files in Elvis DAM, on this Mac with Apple Intel
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/aivis-v1.4.1/Aivis-1.4.1.zip"><img src="assets/Aivis.png" alt="Aivis app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/aivis-v1.6.0/Aivis-1.6.0.zip"><img src="assets/Aivis.png" alt="Aivis app icon" width="128" height="128"></a>
 
-[Download Aivis 1.4.1](https://github.com/iodigital-com/macOS-app-releases/releases/download/aivis-v1.4.1/Aivis-1.4.1.zip) · SHA-256 `eeb80fdb86cc3c8464d80ee99643fefd172f24b6ee16f1b822c323f85d88f4a2` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/aivis-v1.4.1)
+[Download Aivis 1.6.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/aivis-v1.6.0/Aivis-1.6.0.zip) · SHA-256 `f95eff7e3adbebabc5f67259e1638c0a35a78a04c3cddafeb2a402433a08f16c` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/aivis-v1.6.0)
 
 Unzip and open `Aivis.app`; if it is not in Applications, it offers to move itself there. Aivis then checks for updates automatically; you can also choose **Check for Updates…** in the Aivis menu. Installing always asks first. Aivis 1.1.0 and earlier cannot update themselves: install the current version once by hand.
 
-Choose your own API key or a shared Bonzai project in account settings; Bonzai-shi is optional.
+Choose your own API key or a shared Bonzai project in account settings; Bonzai-shi is optional. Shared project keys use the embedded 1Password integration; enable integration with other apps in 1Password. Use the Home folder toolbar button to open your Elvis home folder.
 
 ## Nuvis
 
-Upload and download files and folders between Finder and Elvis DAM, with optional AI tagging. Current version: **1.4.1 (build 11)**. Released 2026-11-25.
+Upload and download files and folders between Finder and Elvis DAM, with optional AI tagging. Current version: **1.6.0 (build 13)**. Released 2026-12-04.
 
 - macOS 27 or later
 - Apple silicon
@@ -73,13 +73,13 @@ Upload and download files and folders between Finder and Elvis DAM, with optiona
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/nuvis-v1.4.1/Nuvis-1.4.1.zip"><img src="assets/Nuvis.png" alt="Nuvis app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/nuvis-v1.6.0/Nuvis-1.6.0.zip"><img src="assets/Nuvis.png" alt="Nuvis app icon" width="128" height="128"></a>
 
-[Download Nuvis 1.4.1](https://github.com/iodigital-com/macOS-app-releases/releases/download/nuvis-v1.4.1/Nuvis-1.4.1.zip) · SHA-256 `5bfaf21b77f19d4bc7aeccd81ef4fee40dbbd4a49f1e92ee280860e8af16ae48` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/nuvis-v1.4.1)
+[Download Nuvis 1.6.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/nuvis-v1.6.0/Nuvis-1.6.0.zip) · SHA-256 `67c7bca087a1196a5145e617dbea11fdf6663e1d0fbdfbcf132fc8eea8205edf` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/nuvis-v1.6.0)
 
 Unzip and open `Nuvis.app`; if it is not in Applications, it offers to move itself there. Nuvis then checks for updates automatically; you can also choose **Check for Updates…** in the Nuvis menu. Installing always asks first. Nuvis 1.1.0 and earlier cannot update themselves: install the current version once by hand.
 
-Choose your own API key or a shared Bonzai project in account settings; Bonzai-shi is optional.
+Choose your own API key or a shared Bonzai project in account settings; Bonzai-shi is optional. Shared project keys use the embedded 1Password integration; enable integration with other apps in 1Password. Use the Home folder toolbar button to open your Elvis home folder.
 
 ## Helpio
 
