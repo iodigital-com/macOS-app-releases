@@ -1,0 +1,28 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Vimpel</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Thu, 10 Dec 2026 15:14:27 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=vimpel&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Write bulletins in a graphical editor with headings, lists, links, quotes, code, alignment, emoji and images; no Markdown needed.
+- Send to email groups and Slack channels at once, now or scheduled up to 120 days ahead, also with your Mac off.
+- See how the email and the Slack post will look before sending, and how many people they reach.
+- Keep every bulletin in a library: drafts, scheduled, recurring, sent and templates; duplicate earlier bulletins to reuse them.
+- Repeat bulletins every week, every other week or every month, scheduled ahead or as a draft with a reminder.
+- Edit or cancel a scheduled bulletin; both the email and the Slack posts are withdrawn.
+- Add an event with a calendar file and an Add to Outlook link, and check whether a meeting room is free.
+- Mention people with @ and channels with #; Slack notifies them and the email links them.
+- Crop, rotate, resize and mark up images, and attach other files to both the email and the Slack post.
+- AI help from iO Bonzai: improve clarity and tone, describe images and translate between English and Swedish.
+- Choose an email background colour.
+- Swedish and English user interface.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/vimpel-v0.1.0/Vimpel-0.1.0.zip" length="4296051" type="application/octet-stream" sparkle:edSignature="AyAbjsS9bq8BB29yGVTOcVk/9T4V1NVzEQO8NPtvcGQJlR0tSZ9JzxNLp0Zg8b7Yy3D2zjJu1lc69p7L4aqtDA=="/>
+        </item>
+    </channel>
+</rss>
