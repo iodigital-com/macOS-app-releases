@@ -279,6 +279,22 @@ Unzip and drag `Bonzai-shi.app` to Applications. Bonzai-shi checks for updates a
 
 Cursor Launcher is now called Grok Launcher. If you still have the older standalone Cursor Launcher or Claude Launcher, quit them, turn off their Open at Login setting and delete them. Existing profiles are kept and used by the bundled launchers.
 
+## Vimpel
+
+Write a bulletin once and send it as an email to mail groups and as a Slack post to channels, now or scheduled. Current version: **0.1.0 (build 6)**. Released 2026-12-09.
+
+- macOS 27 or later
+- Apple silicon
+- An iO Microsoft account and an iO Slack account
+- Signed with Developer ID and notarised by Apple
+- Update archives include Sparkle EdDSA signatures
+
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/vimpel-v0.1.0/Vimpel-0.1.0.zip"><img src="assets/Vimpel.png" alt="Vimpel app icon" width="128" height="128"></a>
+
+[Download Vimpel 0.1.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/vimpel-v0.1.0/Vimpel-0.1.0.zip) · SHA-256 `c207bf70e3196258242e5c3bc44161229cc8a25189a217467289a62ec4f2607f` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/vimpel-v0.1.0)
+
+Unzip and open `Vimpel.app`; it offers to move itself to Applications. Vimpel then checks for updates once a day; you can also choose **Check for Updates…** in the Vimpel menu. Installing always asks first, and an update waits until a bulletin has been sent.
+
 ## All apps
 
 For installed apps with updates configured, use the app's update command — no GitHub account is required to download. Bonzai-shi 0.3.0 is the first updater-enabled version and must be installed manually once; subsequent updates use their separate signed feeds. Releases tagged `-test-` are update tests, not stable versions.
