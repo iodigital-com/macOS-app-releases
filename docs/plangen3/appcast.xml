@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>PlanGen3</title>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Mon, 14 Dec 2026 10:13:59 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=plangen3&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Free trackball rotation over the poles, with optional equator ring and axis.
+- Io, Europa, Mars, Venus and Titan with their own look: volcanoes and lava, ice lineae, dune seas, banded cloud decks and haze.
+- Aurora, cumulus clouds, cloud colour and haze settings.
+- Compact inspector with collapsible sections; every parameter is editable, with undo.
+- Quick Look previews and Finder thumbnails for .planet files.
+- Faster rendering.
+- Automatic updates.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/plangen3-v0.3.0/PlanGen3-0.3.0.zip" length="4304750" type="application/octet-stream" sparkle:edSignature="yWceFT2oAX6j9C0lcm0cXwW7XeKkNI//MK3UCMnZovHuARfEm8qnfjk5XVeyb62r0IoYz6q7lD0AZI7Dbw3nBQ=="/>
+        </item>
+    </channel>
+</rss>
