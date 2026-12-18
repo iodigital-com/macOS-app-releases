@@ -1,0 +1,27 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>SharePointBuddy</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Fri, 18 Dec 2026 13:49:49 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=sharepointbuddy&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- See every SharePoint site you can reach, marked Owner, Member or Access, with search and a role filter.
+- Sync a document library with OneDrive in one click; libraries already synced on this Mac are marked.
+- Owners open member management directly; anyone can open the site or its permissions page in SharePoint.
+- Star sites; sites you follow in SharePoint arrive starred and come first in lists.
+- Copy the contents of a folder to another SharePoint folder inside Microsoft 365, with progress, a time estimate and verification of every file.
+- Queue several copies, run up to three at a time, and pause, resume or remove each one.
+- The queue survives quitting; resuming copies only what is missing and never overwrites anything in the destination.
+- Continue into a destination that already holds an earlier, unfinished copy, copying only what is missing.
+- Large folders that Microsoft 365 refuses to copy at once are copied item by item.
+- Copy differing files again, or keep the copy as it is, when verification finds differences.
+- Create a new destination folder while choosing where to copy.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/sharepointbuddy-v0.1.0/SharePointBuddy-0.1.0.zip" length="3029750" type="application/octet-stream" sparkle:edSignature="pmDZLNQIuCUPHt0BjP44oJmiyv/HXCw35f4fGf5gIEQGgCdrUtsaz6VktyC5j3VlmNnrtu8oxXjInNLbcHraAg=="/>
+        </item>
+    </channel>
+</rss>
