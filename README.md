@@ -295,6 +295,22 @@ Write a bulletin once and send it as an email to mail groups and as a Slack post
 
 Unzip and open `Vimpel.app`; it offers to move itself to Applications. Vimpel then checks for updates once a day; you can also choose **Check for Updates…** in the Vimpel menu. Installing always asks first, and an update waits until a bulletin has been sent.
 
+## SharePointBuddy
+
+See every SharePoint site you can reach, marked Owner, Member or Access, and sync its libraries with OneDrive in one click. Copy the contents of a folder to another SharePoint folder inside Microsoft 365, with a queue, progress, resume and verification of every file; nothing in the destination is ever overwritten. Sign in with your iO account. Current version: **0.1.0 (build 1)**. Released 2026-12-18.
+
+- macOS 26 or later
+- Intel and Apple silicon
+- An iO Microsoft account
+- Signed with Developer ID and notarised by Apple
+- Update archives include Sparkle EdDSA signatures
+
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/sharepointbuddy-v0.1.0/SharePointBuddy-0.1.0.zip"><img src="assets/SharePointBuddy.png" alt="SharePointBuddy app icon" width="128" height="128"></a>
+
+[Download SharePointBuddy 0.1.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/sharepointbuddy-v0.1.0/SharePointBuddy-0.1.0.zip) · SHA-256 `50edae45efec4fcad2cc79c05fb20c2c4410f4c5a3b1211fa0b0a685fe0ff3e2` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/sharepointbuddy-v0.1.0)
+
+Unzip and open `SharePointBuddy.app`; it offers to move itself to Applications. SharePointBuddy then checks for updates once a day; you can also choose **Check for Updates…** in the SharePointBuddy menu. Installing always asks first, and an update waits until running copies have finished.
+
 ## All apps
 
 For installed apps with updates configured, use the app's update command — no GitHub account is required to download. Bonzai-shi 0.3.0 is the first updater-enabled version and must be installed manually once; subsequent updates use their separate signed feeds. Releases tagged `-test-` are update tests, not stable versions.
