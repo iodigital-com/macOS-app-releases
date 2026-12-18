@@ -297,7 +297,7 @@ Unzip and open `Vimpel.app`; it offers to move itself to Applications. Vimpel th
 
 ## SharePointBuddy
 
-See every SharePoint site you can reach, marked Owner, Member or Access, and sync its libraries with OneDrive in one click. Copy the contents of a folder to another SharePoint folder inside Microsoft 365, with a queue, progress, resume and verification of every file; nothing in the destination is ever overwritten. Sign in with your iO account. Current version: **0.1.0 (build 1)**. Released 2026-12-18.
+See your own OneDrive and every SharePoint site you can reach, marked Owner, Member or Access, and sync its libraries with OneDrive in one click. Copy the contents of a folder to another OneDrive or SharePoint folder inside Microsoft 365, with a queue, progress, resume and verification of every file; nothing in the destination is ever overwritten. Sign in with your iO account. Current version: **0.1.1 (build 2)**. Released 2026-12-18.
 
 - macOS 26 or later
 - Intel and Apple silicon
@@ -305,9 +305,9 @@ See every SharePoint site you can reach, marked Owner, Member or Access, and syn
 - Signed with Developer ID and notarised by Apple
 - Update archives include Sparkle EdDSA signatures
 
-<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/sharepointbuddy-v0.1.0/SharePointBuddy-0.1.0.zip"><img src="assets/SharePointBuddy.png" alt="SharePointBuddy app icon" width="128" height="128"></a>
+<a href="https://github.com/iodigital-com/macOS-app-releases/releases/download/sharepointbuddy-v0.1.1/SharePointBuddy-0.1.1.zip"><img src="assets/SharePointBuddy.png" alt="SharePointBuddy app icon" width="128" height="128"></a>
 
-[Download SharePointBuddy 0.1.0](https://github.com/iodigital-com/macOS-app-releases/releases/download/sharepointbuddy-v0.1.0/SharePointBuddy-0.1.0.zip) · SHA-256 `50edae45efec4fcad2cc79c05fb20c2c4410f4c5a3b1211fa0b0a685fe0ff3e2` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/sharepointbuddy-v0.1.0)
+[Download SharePointBuddy 0.1.1](https://github.com/iodigital-com/macOS-app-releases/releases/download/sharepointbuddy-v0.1.1/SharePointBuddy-0.1.1.zip) · SHA-256 `37e8f3c5ba30b8d3d127343d45d23a9dfb4d666fe0fd3215f8ae35f29ae42c97` · [Release notes](https://github.com/iodigital-com/macOS-app-releases/releases/tag/sharepointbuddy-v0.1.1)
 
 Unzip and open `SharePointBuddy.app`; it offers to move itself to Applications. SharePointBuddy then checks for updates once a day; you can also choose **Check for Updates…** in the SharePointBuddy menu. Installing always asks first, and an update waits until running copies have finished.
 
