@@ -3,6 +3,22 @@
     <channel>
         <title>SharePointBuddy</title>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Fri, 18 Dec 2026 15:22:02 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=sharepointbuddy&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Your own OneDrive is listed first, so you can copy folders between OneDrive and SharePoint.
+- An update never restarts the app while copies are running; it waits until they are done.
+- The Mac stays awake while copies run, and a notification tells you when a copy is done or needs a look.
+- Help › Export Diagnostics… saves a report to send with a bug report. File names and e-mail addresses are left out.
+- Permissions is shown only on sites you own.
+- Clearer message when your account has no access yet: ask IT to add you to the right group.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/sharepointbuddy-v0.1.1/SharePointBuddy-0.1.1.zip" length="3092278" type="application/octet-stream" sparkle:edSignature="guA/4dkwpil8HouWPL+yvjb+smXCNIYZKE2/gDXlzSSablax0P5nWdOE0Ek118KovcXlp3+uakiYMIuccGTNAw=="/>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Fri, 18 Dec 2026 13:49:49 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=sharepointbuddy&amp;expanded=true</sparkle:fullReleaseNotesLink>
