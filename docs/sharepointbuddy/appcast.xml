@@ -3,6 +3,19 @@
     <channel>
         <title>SharePointBuddy</title>
         <item>
+            <title>0.1.2</title>
+            <pubDate>Mon, 21 Dec 2026 16:16:35 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=sharepointbuddy&amp;expanded=true</sparkle:fullReleaseNotesLink>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Copies cope much better when Microsoft 365 is busy: the app waits as Microsoft asks, checks progress less often and starts one copy at a time until it eases, instead of giving up.
+- The Copy view tells you when Microsoft 365 is slowing copies down, and when a copy has made no progress for a while.
+- Office documents that SharePoint updates with its own properties during a copy now count as verified. Larger differences are still reported.
+]]></description>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/sharepointbuddy-v0.1.2/SharePointBuddy-0.1.2.zip" length="3137355" type="application/octet-stream" sparkle:edSignature="8482i7hmsQpRbgJGv93E8RUuPoZmHPBUwT8b53Vv5xgdrn+l1dR9xzR6x8sFAD8RYHzSpyO2/2Ts40t2lC4XBQ=="/>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Fri, 18 Dec 2026 15:22:02 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/iodigital-com/macOS-app-releases/releases?q=sharepointbuddy&amp;expanded=true</sparkle:fullReleaseNotesLink>
