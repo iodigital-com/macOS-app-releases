@@ -3,6 +3,14 @@
     <channel>
         <title>Nutag</title>
         <item>
+            <title>0.4.2</title>
+            <pubDate>Thu, 31 Dec 2026 00:13:50 +0100</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/iodigital-com/macOS-app-releases/releases/download/nutag-v0.4.2/Nutag-0.4.2.zip" length="9727761" type="application/octet-stream" sparkle:edSignature="3poCosGXadsmL85AuZM9LFsUx/ZBiPMvVFgj23LxIUN8MRdJmWUubpsySkPEUq88yBMhSOxGM3JND5bBGOvQBQ=="/>
+        </item>
+        <item>
             <title>0.4.1</title>
             <pubDate>Thu, 17 Dec 2026 13:11:02 +0100</pubDate>
             <sparkle:version>8</sparkle:version>
